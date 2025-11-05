@@ -1,2 +1,2 @@
-# Practical_12
+# Practical_12 Погорелый
 Completed practical work 12 for MDK01.01
